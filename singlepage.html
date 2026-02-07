@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Single Page Assignment</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body { width: 100vw; height: 100vh; overflow: hidden; }  /* Use vw/vh for true full viewport */
+        .cloud-tag { /* your cloud styles */ }
+        /* Add other CSS here */
+    </style>
+    <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    .cloud-tag {
+      background-color: skyblue;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 10px;
+      text-align: center;
+      font-size: 20px;
+    }
+
+    #main {
+      padding: 20px;
+    }
+
+    button {
+      padding: 10px 15px;
+      background-color: #28a745;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #218838;
+    }
+  </style>
+</head> 
+    <!-- Inline JS goes here -->
+</head>
+<body>
+<header class="cloud-tag">
+  <h1>Single Page Website</h1>
+  <p>HTML • CSS • JavaScript</p>
+</header>
+
+<section id="main">
+  <h2>About This Page</h2>
+  <p>
+    This single-page website is created as part of an assignment
+    to demonstrate basic HTML structure, CSS styling, and JavaScript interaction.
+  </p>
+
+  <h3>Features</h3>
+  <ul>
+    <li>Simple layout</li>
+    <li>Styled using CSS</li>
+    <li>Form interaction using JavaScript</li>
+  </ul>
+</section>
+
+<section class="cloud-tag">
+  <h2>Contact Form</h2>
+
+  <form onsubmit="handleSubmit(event)">
+    <input type="text" placeholder="Enter your name" required>
+    <br><br>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<script>
+ // Button click alert
+const button = document.querySelector('button');
+if (button) {
+    button.addEventListener('click', () => {
+        alert('Button clicked!');
+    });
+}
+// Simple form handling
+const form = document.querySelector('form');
+if (form) {
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        alert('Form submitted!');
+    });
+}
+</script>
+
+</body>
+</html>
